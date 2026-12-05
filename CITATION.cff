@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "vciy-verify: Multi-Authority CVE Precedence & Sibling-Handler Verifier"
+message: "If you use vciy-verify or reference its upstream vulnerability advisories, please cite this software."
+type: software
+authors:
+  - family-names: "Corners"
+    given-names: "Jonathan"
+    affiliation: "Voxell, Inc."
+url: "https://vciy.com/advisories"
+repository-code: "https://github.com/VoxellInc/vciy-verify"
+version: "0.2.1"
+date-released: "2026-11-28"

@@ -75,3 +75,10 @@ vciy-verify = "0.2"
 - [Upstream Security Advisories](https://vciy.com/advisories)
 - [Field Notes & Articles](https://vciy.com/articles)
 - [Validation & Methodology](https://vciy.com/validation)
+
+## Multi-Authority CVSS, VEX & Compliance References
+
+- [CVE-2026-76284: Separating Cisco CNA, NIST NVD, and CISA ADP CVSS Vectors](https://vciy.com/articles/cve-2026-76284-cisa-adp-multi-authority-cvss-conflict) ([CVE-2026-76284 receipt](https://vciy.com/cve/CVE-2026-76284))
+- [CycloneDX VEX & Dependency-Track Signer Attribution](https://vciy.com/articles/cyclonedx-vex-dependency-track-author-attribution) ([Vulnerability Decision Records](https://vciy.com/vdr))
+- [OpenVEX v0.2.0 False-Positive Decision Records on Ubuntu Packages](https://vciy.com/articles/openvex-ubuntu-false-positive-decision-records)
+- [Live CISA KEV Catalog](https://vciy.com/kev) and [CISA BOD 26-04 Compliance Tracker](https://vciy.com/compliance/bod-26-04)
