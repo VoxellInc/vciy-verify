@@ -68,13 +68,23 @@ vciy-verify = "0.2"
 - [vciy-2026-0008](https://vciy.com/advisories/vciy-2026-0008): `mhdzumair/mediaflow-proxy` missing internal-address validation in HLS, DASH, and transcode routes (`CWE-918`)
 - [vciy-2026-0009](https://vciy.com/advisories/vciy-2026-0009): `givanz/Vvveb` incomplete `CVE-2026-41934` template upload restriction in `MediaTrait` (`CWE-434`, fixed in `1.0.9.0` / `GHSA-7h6v-ww3f-24pp`)
 
+## Interactive MCP & Autonomous Agent Storefront (`ZeroClick`)
+
+Connect **OpenAI Codex CLI**, **Claude Code**, **Cursor**, or **Google Antigravity** directly to [Vesper Sovereign AI](https://vciy.com/vesper) (`ai.voxell/vciy`) for live scanner crushing, upstream fix-commit patch audits (`vciy_audit_patch`), and multi-authority CVE lookups:
+
+```bash
+codex mcp add vciy --url https://app.vciy.com/api/v1/mcp
+claude mcp add --transport http vciy https://app.vciy.com/api/v1/mcp
+```
+
+Autonomous AppSec agents can self-provision plans via [https://agents.vciy.com/manifest.json](https://agents.vciy.com/manifest.json) (`ZC-Agent-Authorization: Bearer <vk_key>` on `402` purchase challenges).
+
 ## Links
 
-- [VCIY Vulnerability Intelligence & Decision Records](https://vciy.com/vdr)
-- [Full CISA KEV Catalogue](https://vciy.com/kev)
-- [Upstream Security Advisories](https://vciy.com/advisories)
-- [Field Notes & Articles](https://vciy.com/articles)
-- [Validation & Methodology](https://vciy.com/validation)
+- [Vesper Sovereign AI Workbench](https://vciy.com/vesper) and [Vulnerability Decision Records](https://vciy.com/vdr)
+- [Full CISA KEV Catalogue](https://vciy.com/kev), [2026 CISA KEV Additions](https://vciy.com/kev/2026), and [Scoreboard](https://vciy.com/scoreboard)
+- [Upstream Security Advisories](https://vciy.com/advisories) and [Field Notes & Articles](https://vciy.com/articles)
+- [Validation & Methodology](https://vciy.com/validation) and [Companion Verified Docs MCP (`ai.voxell/forge`)](https://voxell.ai/forge/)
 
 ## Multi-Authority CVSS, VEX & Compliance References
 
