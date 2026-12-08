@@ -1,5 +1,9 @@
 # vciy-verify
 
+[![AI Docs Truth](https://api.voxell.ai/badge/github.com/voxellinc/vciy-verify.svg)](https://voxell.ai/audit/)
+[![vciy VEX audit](https://app.vciy.com/api/v1/badge/vex?status=pass)](https://vciy.com/vex)
+[![vciy CISA KEV](https://app.vciy.com/api/v1/badge/kev)](https://vciy.com/kev)
+
 Open-source Go module, Rust crate, and GitHub Action for multi-authority CVE triage precedence, path-containment verification, and offline appliance configuration checks, backed by dated vulnerability receipts on [vciy.com](https://vciy.com).
 
 ## Why this exists
@@ -84,7 +88,8 @@ Autonomous AppSec agents can self-provision plans via [https://agents.vciy.com/m
 - [Vesper Sovereign AI Workbench](https://vciy.com/vesper) and [Vulnerability Decision Records](https://vciy.com/vdr)
 - [Full CISA KEV Catalogue](https://vciy.com/kev), [2026 CISA KEV Additions](https://vciy.com/kev/2026), and [Scoreboard](https://vciy.com/scoreboard)
 - [Upstream Security Advisories](https://vciy.com/advisories) and [Field Notes & Articles](https://vciy.com/articles)
-- [Validation & Methodology](https://vciy.com/validation) and [Companion Verified Docs MCP (`ai.voxell/forge`)](https://voxell.ai/forge/)
+- [CycloneDX & OpenVEX Audit Gate](https://vciy.com/vex), [Validation & Methodology](https://vciy.com/validation), and [Voxell Open Engineering Hub](https://voxellinc.github.io)
+- [Companion Verified Docs MCP (`ai.voxell/forge`)](https://voxell.ai/forge/), [AI Docs Truth Audit](https://voxell.ai/audit/), and [arXiv Retrieval Benchmark](https://voxell.ai/retrieval/arxiv-papers/)
 
 ## Multi-Authority CVSS, VEX & Compliance References
 
