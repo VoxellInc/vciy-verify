@@ -33,6 +33,8 @@
 // # Reference Portals
 //
 //   - https://vciy.com
+//   - https://vciy.com/verify
+//   - https://vciy.com/trust
 //   - https://vciy.com/kev
 //   - https://vciy.com/vex
 //   - https://vciy.com/scoreboard
