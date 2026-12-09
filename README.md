@@ -1,6 +1,7 @@
 # vciy-verify
 
 [![AI Docs Truth](https://api.voxell.ai/badge/github.com/voxellinc/vciy-verify.svg)](https://voxell.ai/audit/)
+[![Go Reference](https://pkg.go.dev/badge/github.com/VoxellInc/vciy-verify.svg)](https://pkg.go.dev/github.com/VoxellInc/vciy-verify)
 [![vciy VEX audit](https://app.vciy.com/api/v1/badge/vex?status=pass)](https://vciy.com/vex)
 [![vciy CISA KEV](https://app.vciy.com/api/v1/badge/kev)](https://vciy.com/kev)
 
@@ -15,7 +16,7 @@ Open-source Go module, Rust crate, and GitHub Action for multi-authority CVE tri
 ## Install & Run (Go)
 
 ```bash
-go install github.com/VoxellInc/vciy-verify/cmd/vciy-verify@v0.2.1
+go install github.com/VoxellInc/vciy-verify/cmd/vciy-verify@v0.2.2
 vciy-verify CVE-2026-76519 CVE-2026-20079 CVE-2026-0322
 vciy-verify -panos-xml running-config.xml
 ```
@@ -88,8 +89,8 @@ Autonomous AppSec agents can self-provision plans via [https://agents.vciy.com/m
 - [Vesper Sovereign AI Workbench](https://vciy.com/vesper) and [Vulnerability Decision Records](https://vciy.com/vdr)
 - [Full CISA KEV Catalogue](https://vciy.com/kev), [2026 CISA KEV Additions](https://vciy.com/kev/2026), and [Scoreboard](https://vciy.com/scoreboard)
 - [Upstream Security Advisories](https://vciy.com/advisories) and [Field Notes & Articles](https://vciy.com/articles)
-- [CycloneDX & OpenVEX Audit Gate](https://vciy.com/vex), [Validation & Methodology](https://vciy.com/validation), and [Voxell Open Engineering Hub](https://voxellinc.github.io)
-- [Companion Verified Docs MCP (`ai.voxell/forge`)](https://voxell.ai/forge/), [AI Docs Truth Audit](https://voxell.ai/audit/), and [arXiv Retrieval Benchmark](https://voxell.ai/retrieval/arxiv-papers/)
+- [CycloneDX & OpenVEX Audit Gate](https://vciy.com/vex), [vciy MCP Server](https://vciy.com/mcp), [Validation & Methodology](https://vciy.com/validation), and [Voxell Open Engineering Hub](https://voxellinc.github.io)
+- [Companion Verified Docs MCP (`ai.voxell/forge`)](https://voxell.ai/forge/), [Remote MCP Directory](https://voxell.ai/mcp/), [AI Docs Truth Audit](https://voxell.ai/audit/), [arXiv Retrieval Benchmark](https://voxell.ai/retrieval/arxiv-papers/), and [Trust & Reliability](https://voxell.ai/trust/)
 
 ## Multi-Authority CVSS, VEX & Compliance References
 

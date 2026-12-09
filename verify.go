@@ -32,11 +32,20 @@
 //
 // # Reference Portals
 //
+//   - https://vciy.com
 //   - https://vciy.com/kev
+//   - https://vciy.com/vex
+//   - https://vciy.com/scoreboard
+//   - https://vciy.com/mcp
 //   - https://vciy.com/advisories
 //   - https://vciy.com/articles
 //   - https://vciy.com/vdr
 //   - https://vciy.com/validation
+//   - https://voxell.ai/forge/
+//   - https://voxell.ai/mcp/
+//   - https://voxell.ai/audit/
+//   - https://voxell.ai/retrieval/arxiv-papers/
+//   - https://voxell.ai/trust/
 package vciyverify
 
 import (
