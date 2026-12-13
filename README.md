@@ -2,8 +2,8 @@
 
 [![AI Docs Truth](https://api.voxell.ai/badge/github.com/voxellinc/vciy-verify.svg)](https://voxell.ai/audit/)
 [![Go Reference](https://pkg.go.dev/badge/github.com/VoxellInc/vciy-verify.svg)](https://pkg.go.dev/github.com/VoxellInc/vciy-verify)
-[![vciy VEX audit](https://app.vciy.com/api/v1/badge/vex?status=pass)](https://vciy.com/vex)
-[![vciy CISA KEV](https://app.vciy.com/api/v1/badge/kev)](https://vciy.com/kev)
+[![OpenVEX Verified](https://app.vciy.com/badge/openvex.svg)](https://vciy.com/verify)
+[![Live CISA KEV](https://app.vciy.com/badge/kev.svg)](https://vciy.com/kev)
 
 Open-source Go module, Rust crate, and GitHub Action for multi-authority CVE triage precedence, path-containment verification, and offline appliance configuration checks, backed by dated vulnerability receipts on [vciy.com](https://vciy.com) ([Institutional Trust & Feed Provenance](https://vciy.com/trust)).
 
@@ -91,6 +91,7 @@ Autonomous AppSec agents can self-provision plans via [https://agents.vciy.com/m
 - [Vesper Sovereign AI Workbench](https://vciy.com/vesper) and [Vulnerability Decision Records](https://vciy.com/vdr)
 - [Full CISA KEV Catalogue](https://vciy.com/kev), [2026 CISA KEV Additions](https://vciy.com/kev/2026), and [Scoreboard](https://vciy.com/scoreboard)
 - [Upstream Security Advisories](https://vciy.com/advisories) and [Field Notes & Articles](https://vciy.com/articles)
+- [Frontier LLM CVE, CISA KEV & OpenVEX Safety Leaderboard](https://vciy.com/leaderboard) and [Voxell Frontier Contradiction & MCP Leaderboard](https://voxell.ai/leaderboard/)
 - [Browser OpenVEX, CycloneDX VEX & WebCrypto SHA-256 Receipt Verifier](https://vciy.com/verify) and [Institutional Trust & Feed Provenance](https://vciy.com/trust)
 - [CycloneDX & OpenVEX Audit Gate](https://vciy.com/vex), [vciy MCP Server](https://vciy.com/mcp), [Validation & Methodology](https://vciy.com/validation), and [Voxell Open Engineering Hub](https://voxellinc.github.io)
 - [Companion Verified Docs MCP (`ai.voxell/forge`)](https://voxell.ai/forge/), [Remote MCP Directory](https://voxell.ai/mcp/), [AI Docs Truth Audit](https://voxell.ai/audit/), [arXiv Retrieval Benchmark](https://voxell.ai/retrieval/arxiv-papers/), and [Trust & Reliability](https://voxell.ai/trust/)
