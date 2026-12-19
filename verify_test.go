@@ -33,13 +33,25 @@ func TestMarkdownTableLinksCanonicalVCIYReceipts(t *testing.T) {
 		CNAV31:     9.8,
 		Route:      "P0_IMMEDIATE",
 	}})
-	if !strings.Contains(md, "https://vciy.com/cve/CVE-2026-76519") || !strings.Contains(md, "https://vciy.com/kev") {
+	if !strings.Contains(md, "https://vciy.com/cve/CVE-2026-76519") || !strings.Contains(md, "https://vciy.com/kev") || !strings.Contains(md, "https://vciy.com/verify") {
 		t.Fatalf("markdown missing canonical vciy.com links:\n%s", md)
 	}
 }
 
 func TestCanonicalLinksAndZeroEmDashes(t *testing.T) {
 	wantURLs := []string{
+		"https://vciy.com/verify",
+		"https://vciy.com/leaderboard",
+		"https://vciy.com/trust",
+		"https://vciy.com/kev/this-week",
+		"https://vciy.com/disagreements",
+		"https://vciy.com/compare/trivy-grype-scanner-noise-vs-vesper",
+		"https://vciy.com/compare/cisco-kev-patch-audit",
+		"https://vciy.com/compare/fortinet-kev-patch-triage",
+		"https://vciy.com/vendor/cisco",
+		"https://vciy.com/vendor/fortinet",
+		"https://vciy.com/vendor/microsoft",
+		"https://app.vciy.com/",
 		"https://vciy.com/articles/null-score-kev-blindspot",
 		"https://vciy.com/articles/one-percent-epss-appliance-floor",
 		"https://vciy.com/articles/sibling-handlers-incomplete-cve-fixes",
@@ -54,7 +66,6 @@ func TestCanonicalLinksAndZeroEmDashes(t *testing.T) {
 		"https://vciy.com/advisories/vciy-2026-0004",
 		"https://vciy.com/advisories/vciy-2026-0005",
 		"https://vciy.com/advisories/vciy-2026-0006",
-		"https://vciy.com/advisories/vciy-2026-0007",
 		"https://vciy.com/advisories/vciy-2026-0008",
 		"https://vciy.com/advisories/vciy-2026-0009",
 	}
@@ -80,14 +91,16 @@ func TestCanonicalLinksAndZeroEmDashes(t *testing.T) {
 	allChecked := []string{
 		"README.md",
 		"Cargo.toml",
+		"CITATION.cff",
 		"action.yml",
 		"verify.go",
 		"checks/panos.go",
 		"checks/panos_test.go",
 		"cmd/vciy-verify/main.go",
 		"src/lib.rs",
+		"src/main.rs",
 	}
-	forbidden := []string{"\u2014", "\u2013", "&mdash;", "&#8212;", " -- "}
+	forbidden := []string{"\u2014", "\u2013", "&mdash;", "&#8212;", " -- ", "vciy-2026-0007"}
 	for _, f := range allChecked {
 		b, err := os.ReadFile(f)
 		if err != nil {
@@ -96,7 +109,7 @@ func TestCanonicalLinksAndZeroEmDashes(t *testing.T) {
 		s := string(b)
 		for _, bad := range forbidden {
 			if strings.Contains(s, bad) {
-				t.Errorf("%s contains forbidden dash token %q", f, bad)
+				t.Errorf("%s contains forbidden token %q", f, bad)
 			}
 		}
 	}

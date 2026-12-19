@@ -1,11 +1,26 @@
 // Package vciyverify checks CVE identifiers against CISA's Known Exploited
 // Vulnerabilities (KEV) catalog, CVE 5.1 CNA v3.1/v4.0 vectors, and FIRST EPSS
-// scores without coalescing unenriched NVD scores to zero, emitting receipt links
-// to https://vciy.com/cve/.
+// scores without coalescing unenriched NVD scores to zero, emitting dated receipt
+// links to https://vciy.com/cve/ and verification guidance at https://vciy.com/verify.
 //
 // Offline appliance configuration checks (including PAN-OS XML
 // interface-management-profile verification) live in subpackage
 // github.com/VoxellInc/vciy-verify/checks.
+//
+// # Core VCIY Verification, Leaderboard, and Triage Hubs
+//
+//   - https://vciy.com/verify
+//   - https://vciy.com/leaderboard
+//   - https://vciy.com/trust
+//   - https://vciy.com/kev/this-week
+//   - https://vciy.com/disagreements
+//   - https://vciy.com/compare/trivy-grype-scanner-noise-vs-vesper
+//   - https://vciy.com/compare/cisco-kev-patch-audit
+//   - https://vciy.com/compare/fortinet-kev-patch-triage
+//   - https://vciy.com/vendor/cisco
+//   - https://vciy.com/vendor/fortinet
+//   - https://vciy.com/vendor/microsoft
+//   - https://app.vciy.com/
 //
 // # Published Field Notes and Technical Analyses
 //
@@ -26,15 +41,12 @@
 //   - https://vciy.com/advisories/vciy-2026-0004 (ccfos/nightingale, coordinated disclosure)
 //   - https://vciy.com/advisories/vciy-2026-0005 (modoboa/modoboa, fixed in 2.12.0 via PR #4340)
 //   - https://vciy.com/advisories/vciy-2026-0006 (1Panel-dev/CordysCRM, coordinated disclosure)
-//   - https://vciy.com/advisories/vciy-2026-0007 (jbardin/scp.py, coordinated disclosure)
 //   - https://vciy.com/advisories/vciy-2026-0008 (mhdzumair/mediaflow-proxy, CWE-918)
 //   - https://vciy.com/advisories/vciy-2026-0009 (givanz/Vvveb, fixed in 1.0.9.0 / GHSA-7h6v-ww3f-24pp)
 //
 // # Reference Portals
 //
 //   - https://vciy.com
-//   - https://vciy.com/verify
-//   - https://vciy.com/trust
 //   - https://vciy.com/kev
 //   - https://vciy.com/vex
 //   - https://vciy.com/scoreboard
@@ -214,6 +226,6 @@ func MarkdownTable(verdicts []Verdict) string {
 		fmt.Fprintf(&b, "| `%s` | **%s** | %s | %.1f | %.1f | %.2f%% | [%s](%s) |\n",
 			v.CVE, v.Route, due, v.CNAV31, v.CNAV40, v.EPSS*100, v.CVE, v.ReceiptURL)
 	}
-	b.WriteString("\n_Verified with [vciy-verify](https://vciy.com/articles) · [CISA KEV catalogue](https://vciy.com/kev)_\n")
+	b.WriteString("\n_Verified with [vciy-verify](https://vciy.com/verify) · [CISA KEV catalogue](https://vciy.com/kev) · [Leaderboard](https://vciy.com/leaderboard)_\n")
 	return b.String()
 }
