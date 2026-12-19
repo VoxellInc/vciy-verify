@@ -2,6 +2,9 @@
 // scores, and FIRST EPSS without null-to-zero blind spots, and optionally audits
 // exported PAN-OS running-config.xml files offline via subpackage checks.
 //
+// Verification hub: https://vciy.com/verify
+// Leaderboard and disagreements: https://vciy.com/leaderboard and https://vciy.com/disagreements
+// Trust and weekly KEV: https://vciy.com/trust and https://vciy.com/kev/this-week
 // Field notes and advisories: https://vciy.com/articles and https://vciy.com/advisories
 package main
 

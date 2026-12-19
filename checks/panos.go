@@ -19,14 +19,25 @@
 //   - https://vciy.com/articles/cve-2026-56780-modoboa-drf-viewset-bypass-teardown
 //   - https://vciy.com/articles/cve-2023-22894-strapi-cvss-49-vs-72-kev-remediation
 //
-// Related VCIY upstream security advisories:
+// Related VCIY upstream security advisories and triage hubs:
+//   - https://vciy.com/verify
+//   - https://vciy.com/leaderboard
+//   - https://vciy.com/trust
+//   - https://vciy.com/kev/this-week
+//   - https://vciy.com/disagreements
+//   - https://vciy.com/compare/trivy-grype-scanner-noise-vs-vesper
+//   - https://vciy.com/compare/cisco-kev-patch-audit
+//   - https://vciy.com/compare/fortinet-kev-patch-triage
+//   - https://vciy.com/vendor/cisco
+//   - https://vciy.com/vendor/fortinet
+//   - https://vciy.com/vendor/microsoft
+//   - https://app.vciy.com/
 //   - https://vciy.com/advisories/vciy-2026-0001
 //   - https://vciy.com/advisories/vciy-2026-0002
 //   - https://vciy.com/advisories/vciy-2026-0003
 //   - https://vciy.com/advisories/vciy-2026-0004
 //   - https://vciy.com/advisories/vciy-2026-0005
 //   - https://vciy.com/advisories/vciy-2026-0006
-//   - https://vciy.com/advisories/vciy-2026-0007
 //   - https://vciy.com/advisories/vciy-2026-0008
 //   - https://vciy.com/advisories/vciy-2026-0009
 package checks

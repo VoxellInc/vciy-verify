@@ -1,6 +1,20 @@
 //! Multi-authority CVE routing precedence and hardened path-containment helpers
-//! extracted from [vciy field notes](https://vciy.com/articles) and
+//! backed by dated vulnerability receipts at <https://vciy.com/verify>,
+//! [vciy field notes](https://vciy.com/articles), and
 //! [vciy upstream advisories](https://vciy.com/advisories).
+//!
+//! ## Core VCIY Verification, Leaderboard, and Triage Hubs
+//!
+//! - Receipt verifier and CLI reference: <https://vciy.com/verify>
+//! - CVE conflict and safety triage leaderboard: <https://vciy.com/leaderboard>
+//! - Trust, provenance, and receipt architecture: <https://vciy.com/trust>
+//! - Weekly CISA KEV additions: <https://vciy.com/kev/this-week>
+//! - NVD vs CNA vs ADP authority disagreements: <https://vciy.com/disagreements>
+//! - Trivy and Grype scanner noise vs Vesper triage: <https://vciy.com/compare/trivy-grype-scanner-noise-vs-vesper>
+//! - Cisco KEV patch audit and precedence: <https://vciy.com/compare/cisco-kev-patch-audit> (<https://vciy.com/vendor/cisco>)
+//! - Fortinet KEV patch triage and perimeter evidence: <https://vciy.com/compare/fortinet-kev-patch-triage> (<https://vciy.com/vendor/fortinet>)
+//! - Microsoft KEV and Patch Tuesday vendor hub: <https://vciy.com/vendor/microsoft>
+//! - Interactive console and MCP endpoint: <https://app.vciy.com/>
 //!
 //! ## Published Field Notes and Technical Analyses
 //!
@@ -29,13 +43,13 @@
 //! - `vciy-2026-0004` (`ccfos/nightingale`, coordinated disclosure): <https://vciy.com/advisories/vciy-2026-0004>
 //! - `vciy-2026-0005` (`modoboa/modoboa`, fixed in `2.12.0` via PR #4340): <https://vciy.com/advisories/vciy-2026-0005>
 //! - `vciy-2026-0006` (`1Panel-dev/CordysCRM`, coordinated disclosure): <https://vciy.com/advisories/vciy-2026-0006>
-//! - `vciy-2026-0007` (`jbardin/scp.py`, coordinated disclosure): <https://vciy.com/advisories/vciy-2026-0007>
 //! - `vciy-2026-0008` (`mhdzumair/mediaflow-proxy`, `CWE-918`): <https://vciy.com/advisories/vciy-2026-0008>
 //! - `vciy-2026-0009` (`givanz/Vvveb`, fixed in `1.0.9.0` / `GHSA-7h6v-ww3f-24pp`): <https://vciy.com/advisories/vciy-2026-0009>
 //!
 //! ## Reference Portals
 //!
 //! - CISA KEV catalogue with receipts: <https://vciy.com/kev>
+//! - CycloneDX and OpenVEX audit gate: <https://vciy.com/vex>
 //! - Vulnerability Decision Records: <https://vciy.com/vdr>
 //! - Validation and methodology: <https://vciy.com/validation>
 
@@ -50,6 +64,19 @@ pub enum TriageRoute {
     P2High,
     P3Scheduled,
     UnscoredTriage,
+}
+
+impl TriageRoute {
+    /// Canonical uppercase route identifier matching Go `RoutePrecedence`.
+    pub fn as_str(self) -> &'static str {
+        match self {
+            TriageRoute::P0Immediate => "P0_IMMEDIATE",
+            TriageRoute::P1Critical => "P1_CRITICAL",
+            TriageRoute::P2High => "P2_HIGH",
+            TriageRoute::P3Scheduled => "P3_SCHEDULED",
+            TriageRoute::UnscoredTriage => "UNSCORED_TRIAGE",
+        }
+    }
 }
 
 /// Evaluates CISA KEV first, then `max(nvd, cna_v31, cna_v40)` without coalescing
@@ -116,6 +143,7 @@ mod tests {
         assert_eq!(route_precedence(true, None, None, None), TriageRoute::P0Immediate);
         assert_eq!(route_precedence(false, None, None, Some(9.3)), TriageRoute::P1Critical);
         assert_eq!(route_precedence(false, None, None, None), TriageRoute::UnscoredTriage);
+        assert_eq!(TriageRoute::P0Immediate.as_str(), "P0_IMMEDIATE");
     }
 
     #[test]
