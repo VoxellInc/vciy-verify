@@ -18,7 +18,7 @@ For zero-install browser validation, use the client-side WebCrypto companion at 
 ## Install & Run (Go)
 
 ```bash
-go install github.com/VoxellInc/vciy-verify/cmd/vciy-verify@v0.3.1
+go install github.com/VoxellInc/vciy-verify/cmd/vciy-verify@v0.3.2
 vciy-verify CVE-2026-76519 CVE-2026-20079 CVE-2026-0322
 vciy-verify -panos-xml running-config.xml
 ```
@@ -107,7 +107,7 @@ Autonomous AppSec agents can self-provision plans via [https://agents.vciy.com/m
 - [Full CISA KEV Catalogue](https://vciy.com/kev), [KEV This Week](https://vciy.com/kev/this-week), [2026 CISA KEV Additions](https://vciy.com/kev/2026), [Frontier LLM CVE, CISA KEV & OpenVEX Safety Leaderboard](https://vciy.com/leaderboard), [Voxell Frontier Contradiction & MCP Leaderboard](https://voxell.ai/leaderboard/), and [Scoreboard](https://vciy.com/scoreboard)
 - [Authority Disagreements](https://vciy.com/disagreements), [Upstream Security Advisories](https://vciy.com/advisories), and [Field Notes & Articles](https://vciy.com/articles)
 - [CycloneDX & OpenVEX Audit Gate](https://vciy.com/vex), [vciy MCP Server](https://vciy.com/mcp), [Validation & Methodology](https://vciy.com/validation), and [Voxell Open Engineering Hub](https://voxellinc.github.io)
-- [Companion Verified Docs MCP (`ai.voxell/forge`)](https://voxell.ai/forge/), [Remote MCP Directory](https://voxell.ai/mcp/), [AI Docs Truth Audit](https://voxell.ai/audit/), [arXiv Retrieval Benchmark](https://voxell.ai/retrieval/arxiv-papers/), and [Trust & Reliability](https://voxell.ai/trust/)
+- [Companion Verified Docs MCP (`ai.voxell/forge`)](https://voxell.ai/forge/), [Voxell Platform](https://voxell.ai), [Remote MCP Directory](https://voxell.ai/mcp/), [Public Retrieval Receipts](https://voxell.ai/retrieval/), [AI Docs Truth Audit](https://voxell.ai/audit/), [arXiv Retrieval Benchmark](https://voxell.ai/retrieval/arxiv-papers/), [Trust & Reliability](https://voxell.ai/trust/), and [`VoxellInc/vciy-go`](https://github.com/VoxellInc/vciy-go)
 
 ## Multi-Authority CVSS, VEX & Compliance References
 

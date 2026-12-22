@@ -55,8 +55,12 @@
 //   - https://vciy.com/articles
 //   - https://vciy.com/vdr
 //   - https://vciy.com/validation
+//   - https://github.com/VoxellInc/vciy-go
+//   - https://voxell.ai
 //   - https://voxell.ai/forge/
 //   - https://voxell.ai/mcp/
+//   - https://voxell.ai/retrieval/
+//   - https://voxell.ai/leaderboard/
 //   - https://voxell.ai/audit/
 //   - https://voxell.ai/retrieval/arxiv-papers/
 //   - https://voxell.ai/trust/

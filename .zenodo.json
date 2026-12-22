@@ -1,0 +1,55 @@
+{
+  "title": "vciy-verify: Multi-Authority CVE Precedence & Sibling-Handler Verifier",
+  "upload_type": "software",
+  "license": "mit",
+  "version": "0.3.2",
+  "publication_date": "2026-12-22",
+  "description": "Open-source Go module, Rust crate, and GitHub Action for multi-authority CVE triage precedence, path-containment verification, and offline appliance configuration checks backed by dated vulnerability receipts at https://vciy.com/verify.",
+  "creators": [
+    {
+      "name": "Corners, Jonathan",
+      "affiliation": "Voxell, Inc."
+    }
+  ],
+  "keywords": [
+    "CVE",
+    "CISA KEV",
+    "OpenVEX",
+    "EPSS",
+    "Go",
+    "Rust",
+    "Vulnerability Triage"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/VoxellInc/vciy-verify",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://vciy.com/verify",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://vciy.com/scoreboard",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://vciy.com/kev",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://voxell.ai/retrieval/",
+      "relation": "isReferencedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://voxell.ai/mcp/",
+      "relation": "isReferencedBy",
+      "scheme": "url"
+    }
+  ]
+}
